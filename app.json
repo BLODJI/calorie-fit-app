@@ -1,0 +1,16 @@
+
+{
+  "expo": {
+    "name": "Calorie Fit",
+    "slug": "calorie-fit-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F2F8F4"
+    },
+    "android": {
+      "package": "com.caloriefit.app"
+    }
+  }
+}
